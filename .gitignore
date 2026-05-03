@@ -1,0 +1,14 @@
+Library/
+Temp/
+Build/
+Builds/
+Logs/
+UserSettings/
+MemoryCaptures/
+
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.svd
